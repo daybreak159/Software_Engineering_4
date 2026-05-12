@@ -1,0 +1,7 @@
+dataset:
+  name: sample_single_cell_vectors
+  dimension: 3
+
+search:
+  top_k: 3
+  metric: squared_euclidean
